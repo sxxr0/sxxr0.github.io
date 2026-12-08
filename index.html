@@ -294,6 +294,7 @@ ul.built li::marker { color: var(--accent); }
 
 /* Media placeholders */
 figure { margin: 0; min-width: 0; }
+[hidden] { display: none !important; }
 figcaption { margin-top: 0.55rem; font-size: var(--text-sm); color: var(--muted); }
 .shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
 .ph {
@@ -503,7 +504,8 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
 
     <div class="detail-grid">
       <div class="detail-main">
-        <figure>
+        <!-- Hidden until the video exists: once it is in place, remove "hidden" from the figure below. -->
+        <figure hidden>
           <!-- PLACEHOLDER 1. Replace the div below with:
           <video src="assets/lustral-demo.mp4" poster="assets/lustral-demo.jpg" controls muted playsinline preload="metadata"></video>
           -->
@@ -547,7 +549,8 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
           <li>Crash reports that name the mods involved, unit and end-to-end tests, and CI and releases on GitHub Actions.</li>
         </ul>
 
-        <div class="shots">
+        <!-- Hidden until both screenshots exist: once they are in place, remove "hidden" from the div below. -->
+        <div class="shots" hidden>
           <figure>
             <!-- PLACEHOLDER 2. Replace the div below with:
             <img src="assets/lustral-generator.png" alt="Lustral generating interop assemblies on a game's first launch" width="1600" height="1000">
