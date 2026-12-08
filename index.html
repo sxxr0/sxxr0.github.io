@@ -436,19 +436,6 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
           </div>
         </a>
 
-        <a class="card" href="#il2cppinterop">
-          <div class="thumb">
-            <img class="logo" src="https://raw.githubusercontent.com/BepInEx/Il2CppInterop/d4535df0840963916a6bd2df2d935453e035b9eb/logo/logo_big.svg" alt="">
-          </div>
-          <div class="card-body">
-            <p class="card-meta mono">Contributor · 2024 – now</p>
-            <h3>Il2CppInterop</h3>
-            <p>The library that lets C# mods run inside IL2CPP games. 28 merged pull requests, most of them in its V2 rewrite.</p>
-            <ul class="chips mono"><li>C#</li><li>IL</li><li>28 PRs</li></ul>
-            <span class="more">View project →</span>
-          </div>
-        </a>
-
         <a class="card" href="#melonloader">
           <div class="thumb">
             <img class="logo" src="https://melonwiki.xyz/_media/logo.svg" alt="">
@@ -458,6 +445,19 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
             <h3>MelonLoader</h3>
             <p>A widely used Unity mod loader with 4,000+ GitHub stars. 57 merged pull requests, including a new bootstrap and installer.</p>
             <ul class="chips mono"><li>C#</li><li>NativeAOT</li><li>Avalonia</li><li>57 PRs</li></ul>
+            <span class="more">View project →</span>
+          </div>
+        </a>
+
+        <a class="card" href="#il2cppinterop">
+          <div class="thumb">
+            <img class="logo" src="https://raw.githubusercontent.com/BepInEx/Il2CppInterop/d4535df0840963916a6bd2df2d935453e035b9eb/logo/logo_big.svg" alt="">
+          </div>
+          <div class="card-body">
+            <p class="card-meta mono">Contributor · 2024 – now</p>
+            <h3>Il2CppInterop</h3>
+            <p>The library that lets C# mods run inside IL2CPP games. 28 merged pull requests, most of them in its V2 rewrite.</p>
+            <ul class="chips mono"><li>C#</li><li>IL</li><li>28 PRs</li></ul>
             <span class="more">View project →</span>
           </div>
         </a>
@@ -593,6 +593,68 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
     </div>
 
     <nav class="pager" aria-label="More projects">
+      <a class="next" href="#melonloader"><span class="dir mono">Next project</span>MelonLoader →</a>
+    </nav>
+  </article>
+
+  <!-- ===================== MELONLOADER ===================== -->
+  <article class="detail view" id="melonloader" aria-labelledby="melonloader-h">
+    <a class="back" href="#projects"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a>
+    <div class="detail-head">
+      <p class="card-meta mono">Contributor · 2021 – 2025</p>
+      <h2 id="melonloader-h" tabindex="-1">MelonLoader</h2>
+      <p class="lede">A widely used mod loader for Unity games, with more than 4,000 stars on GitHub. I contributed to it for four years, from small fixes to rewrites of its core parts.</p>
+    </div>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <figure>
+          <div class="shot">
+            <img src="assets/melonloader-installer.png" alt="The MelonLoader installer listing detected Steam games, with the MelonLoader version installed in each" width="753" height="1094" loading="lazy">
+          </div>
+          <figcaption>The MelonLoader installer, rebuilt in Avalonia.</figcaption>
+        </figure>
+
+        <p>This work is on my previous GitHub account, <a href="https://github.com/slxdy">slxdy</a>. Every contribution was written by hand, without any AI tools. The two largest pieces were the native bootstrap and the installer.</p>
+
+        <h3>Highlights</h3>
+        <ul class="prs">
+          <li>
+            <span>Rewrote the native bootstrap from Rust to C# compiled with NativeAOT, so the loader is one language down to its native entry point.</span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/778" target="_blank" rel="noopener">MelonLoader#778</a></span>
+          </li>
+          <li>
+            <span>Rebuilt the official installer from scratch in Avalonia, replacing the WinForms version, with automatic game detection.</span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/19" target="_blank" rel="noopener">MelonLoader.Installer#19</a></span>
+          </li>
+          <li>
+            <span>Added Linux support and a new auto-updater to the installer.</span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/25" target="_blank" rel="noopener">#25</a><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/26" target="_blank" rel="noopener">#26</a></span>
+          </li>
+          <li>
+            <span>Replaced command-line launch options with a config file.</span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/832" target="_blank" rel="noopener">MelonLoader#832</a></span>
+          </li>
+        </ul>
+      </div>
+
+      <aside class="facts-card" aria-label="MelonLoader facts">
+        <dl>
+          <div><dt class="mono">Role</dt><dd>Contributor, as slxdy</dd></div>
+          <div><dt class="mono">Merged pull requests</dt><dd>57, across the loader, its installer, its wiki and its Unity libraries</dd></div>
+          <div><dt class="mono">Built with</dt><dd>C#, NativeAOT, Avalonia, GitHub Actions</dd></div>
+          <div><dt class="mono">Project size</dt><dd>4,000+ stars on GitHub</dd></div>
+        </dl>
+        <div class="links">
+          <a href="https://github.com/LavaGang/MelonLoader">Repository</a>
+          <a href="https://github.com/LavaGang/MelonLoader/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to MelonLoader</a>
+          <a href="https://github.com/LavaGang/MelonLoader.Installer/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to the installer</a>
+        </div>
+      </aside>
+    </div>
+
+    <nav class="pager" aria-label="More projects">
+      <a href="#lustral"><span class="dir mono">Previous project</span>← Lustral</a>
       <a class="next" href="#il2cppinterop"><span class="dir mono">Next project</span>Il2CppInterop →</a>
     </nav>
   </article>
@@ -665,69 +727,7 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
     </div>
 
     <nav class="pager" aria-label="More projects">
-      <a href="#lustral"><span class="dir mono">Previous project</span>← Lustral</a>
-      <a class="next" href="#melonloader"><span class="dir mono">Next project</span>MelonLoader →</a>
-    </nav>
-  </article>
-
-  <!-- ===================== MELONLOADER ===================== -->
-  <article class="detail view" id="melonloader" aria-labelledby="melonloader-h">
-    <a class="back" href="#projects"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>All projects</a>
-    <div class="detail-head">
-      <p class="card-meta mono">Contributor · 2021 – 2025</p>
-      <h2 id="melonloader-h" tabindex="-1">MelonLoader</h2>
-      <p class="lede">A widely used mod loader for Unity games, with more than 4,000 stars on GitHub. I contributed to it for four years, from small fixes to rewrites of its core parts.</p>
-    </div>
-
-    <div class="detail-grid">
-      <div class="detail-main">
-        <figure>
-          <div class="shot">
-            <img src="assets/melonloader-installer.png" alt="The MelonLoader installer listing detected Steam games, with the MelonLoader version installed in each" width="753" height="1094" loading="lazy">
-          </div>
-          <figcaption>The MelonLoader installer, rebuilt in Avalonia.</figcaption>
-        </figure>
-
-        <p>This work is on my previous GitHub account, <a href="https://github.com/slxdy">slxdy</a>. Every contribution was written by hand, without any AI tools. The two largest pieces were the native bootstrap and the installer.</p>
-
-        <h3>Highlights</h3>
-        <ul class="prs">
-          <li>
-            <span>Rewrote the native bootstrap from Rust to C# compiled with NativeAOT, so the loader is one language down to its native entry point.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/778" target="_blank" rel="noopener">MelonLoader#778</a></span>
-          </li>
-          <li>
-            <span>Rebuilt the official installer from scratch in Avalonia, replacing the WinForms version, with automatic game detection.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/19" target="_blank" rel="noopener">MelonLoader.Installer#19</a></span>
-          </li>
-          <li>
-            <span>Added Linux support and a new auto-updater to the installer.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/25" target="_blank" rel="noopener">#25</a><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/26" target="_blank" rel="noopener">#26</a></span>
-          </li>
-          <li>
-            <span>Replaced command-line launch options with a config file.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/832" target="_blank" rel="noopener">MelonLoader#832</a></span>
-          </li>
-        </ul>
-      </div>
-
-      <aside class="facts-card" aria-label="MelonLoader facts">
-        <dl>
-          <div><dt class="mono">Role</dt><dd>Contributor, as slxdy</dd></div>
-          <div><dt class="mono">Merged pull requests</dt><dd>57, across the loader, its installer, its wiki and its Unity libraries</dd></div>
-          <div><dt class="mono">Built with</dt><dd>C#, NativeAOT, Avalonia, GitHub Actions</dd></div>
-          <div><dt class="mono">Project size</dt><dd>4,000+ stars on GitHub</dd></div>
-        </dl>
-        <div class="links">
-          <a href="https://github.com/LavaGang/MelonLoader">Repository</a>
-          <a href="https://github.com/LavaGang/MelonLoader/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to MelonLoader</a>
-          <a href="https://github.com/LavaGang/MelonLoader.Installer/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to the installer</a>
-        </div>
-      </aside>
-    </div>
-
-    <nav class="pager" aria-label="More projects">
-      <a href="#il2cppinterop"><span class="dir mono">Previous project</span>← Il2CppInterop</a>
+      <a href="#melonloader"><span class="dir mono">Previous project</span>← MelonLoader</a>
     </nav>
   </article>
 
@@ -740,7 +740,7 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
 <script>
   (function () {
     // One view at a time: the overview, or a project page named by the URL hash.
-    var projectIds = ["lustral", "il2cppinterop", "melonloader"];
+    var projectIds = ["lustral", "melonloader", "il2cppinterop"];
     var overview = document.getElementById("overview");
 
     function route() {
