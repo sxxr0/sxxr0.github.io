@@ -315,6 +315,8 @@ figcaption { margin-top: 0.55rem; font-size: var(--text-sm); color: var(--muted)
 .ph-what { max-width: 58ch; font-size: 0.92rem; line-height: 1.5; }
 .detail-main .ph-file { padding: 0; background: none; font-size: var(--text-xs); color: var(--muted); }
 video, img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--rule); }
+.shot { display: flex; justify-content: center; padding: clamp(1rem, 4vw, 2rem); background: var(--surface-2); border: 1px solid var(--rule); border-radius: 8px; }
+.shot img { width: auto; max-height: 34rem; border: 0; border-radius: 6px; box-shadow: 0 10px 30px rgb(0 0 0 / 0.25); }
 
 /* Startup flow */
 .flow { --gap: 1.1rem; display: flex; flex-direction: column; gap: var(--gap); font-size: 0.9rem; line-height: 1.5; }
@@ -464,7 +466,7 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
       <div class="also">
         <p class="also-h mono">Also contributed to</p>
         <ul>
-          <li><a href="https://github.com/LavaGang/MelonWiki/pulls?q=is%3Apr+author%3Aslxdy">MelonWiki</a> <span>11 PRs to the docs</span></li>
+          <li><a href="https://github.com/LavaGang/MelonWiki/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">MelonWiki</a> <span>11 PRs to the docs</span></li>
           <li><a href="https://github.com/LavaGang/MelonLoader.UnityDependencies">MelonLoader.UnityDependencies</a> <span>CI pipeline</span></li>
         </ul>
       </div>
@@ -598,12 +600,12 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
     <div class="detail-head">
       <p class="card-meta mono">Contributor · 2024 – now</p>
       <h2 id="il2cppinterop-h" tabindex="-1">Il2CppInterop</h2>
-      <p class="lede">The library that lets C# mods run inside IL2CPP games, where Unity has compiled the game's code to C++. BepInEx and MelonLoader both use it, and Lustral's IL2CPP support is built on its V2 rewrite.</p>
+      <p class="lede">The library that lets C# mods run inside IL2CPP games, where Unity has compiled the game's code to C++. BepInEx and MelonLoader both use it.</p>
     </div>
 
     <div class="detail-grid">
       <div class="detail-main">
-        <p>Most of my V2 work is about injected types: C# classes that a mod registers with the game's runtime, so Unity treats them like its own. The example below is a Unity component from Lustral's documentation.</p>
+        <p>I help with the V2 rewrite mainly because of Lustral: its IL2CPP support is built on V2, so improving V2 directly improves Lustral. Most of that work is about injected types: C# classes that a mod registers with the game's runtime, so Unity treats them like its own. The example below is a Unity component from Lustral's documentation.</p>
 
         <figure class="code">
 <pre><code><span class="tok-k">using</span> Il2CppInterop.Common.Attributes;
@@ -628,19 +630,19 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
         <ul class="prs">
           <li>
             <span>Fixed a major memory leak in the assembly generator.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/BepInEx/Il2CppInterop/pull/193">BepInEx/Il2CppInterop#193</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/BepInEx/Il2CppInterop/pull/193" target="_blank" rel="noopener">BepInEx/Il2CppInterop#193</a></span>
           </li>
           <li>
             <span>Set the type hierarchy of injected classes, so IL2CPP knows what they derive from.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/25">ds5678/Il2CppInterop#25</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/25" target="_blank" rel="noopener">ds5678/Il2CppInterop#25</a></span>
           </li>
           <li>
             <span>Fixed the vtable and interface layout of injected types, so virtual and interface calls from native code reach the right method.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/36">ds5678/Il2CppInterop#36</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/36" target="_blank" rel="noopener">ds5678/Il2CppInterop#36</a></span>
           </li>
           <li>
             <span>Made injected objects work with IL2CPP's garbage collector: it can now find their references, and stores go through its write barrier.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/23">#23</a><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/24">#24</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/23" target="_blank" rel="noopener">#23</a><a class="ref mono" href="https://github.com/ds5678/Il2CppInterop/pull/24" target="_blank" rel="noopener">#24</a></span>
           </li>
         </ul>
       </div>
@@ -653,8 +655,8 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
           <div><dt class="mono">Used by</dt><dd>BepInEx, MelonLoader and Lustral</dd></div>
         </dl>
         <div class="links">
-          <a href="https://github.com/BepInEx/Il2CppInterop/pulls?q=is%3Apr+author%3Aslxdy">My PRs to the main repository</a>
-          <a href="https://github.com/ds5678/Il2CppInterop/pulls?q=is%3Apr+author%3Asxxr0">My PRs to the V2 rewrite</a>
+          <a href="https://github.com/BepInEx/Il2CppInterop/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to the main repository</a>
+          <a href="https://github.com/ds5678/Il2CppInterop/pulls?q=is%3Apr+author%3Asxxr0" target="_blank" rel="noopener">My PRs to the V2 rewrite</a>
         </div>
       </aside>
     </div>
@@ -677,40 +679,31 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
     <div class="detail-grid">
       <div class="detail-main">
         <figure>
-          <!-- PLACEHOLDER 4. Replace the div below with:
-          <img src="assets/melonloader-installer.png" alt="The MelonLoader installer listing detected games" width="1920" height="1080">
-          -->
-          <div class="ph" style="--ratio: 16 / 9" role="img" aria-label="Placeholder for a screenshot of the MelonLoader installer">
-            <span class="ph-kind mono">Screenshot · 16:9</span>
-            <p class="ph-what">The MelonLoader installer's main window with a few detected games in the list. If you can, show the Windows and Linux versions side by side in one image.</p>
-            <code class="ph-file">assets/melonloader-installer.png</code>
+          <div class="shot">
+            <img src="assets/melonloader-installer.png" alt="The MelonLoader installer listing detected Steam games, with the MelonLoader version installed in each" width="753" height="1094" loading="lazy">
           </div>
           <figcaption>The MelonLoader installer, rebuilt in Avalonia.</figcaption>
         </figure>
 
-        <p>This work is on my previous GitHub account, <a href="https://github.com/slxdy">slxdy</a>. The two largest pieces were the native bootstrap and the installer.</p>
+        <p>This work is on my previous GitHub account, <a href="https://github.com/slxdy">slxdy</a>. Every contribution was written by hand, without any AI tools. The two largest pieces were the native bootstrap and the installer.</p>
 
         <h3>Highlights</h3>
         <ul class="prs">
           <li>
             <span>Rewrote the native bootstrap from Rust to C# compiled with NativeAOT, so the loader is one language down to its native entry point.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/778">MelonLoader#778</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/778" target="_blank" rel="noopener">MelonLoader#778</a></span>
           </li>
           <li>
             <span>Rebuilt the official installer from scratch in Avalonia, replacing the WinForms version, with automatic game detection.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/19">MelonLoader.Installer#19</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/19" target="_blank" rel="noopener">MelonLoader.Installer#19</a></span>
           </li>
           <li>
             <span>Added Linux support and a new auto-updater to the installer.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/25">#25</a><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/26">#26</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/25" target="_blank" rel="noopener">#25</a><a class="ref mono" href="https://github.com/LavaGang/MelonLoader.Installer/pull/26" target="_blank" rel="noopener">#26</a></span>
           </li>
           <li>
             <span>Replaced command-line launch options with a config file.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/832">MelonLoader#832</a></span>
-          </li>
-          <li>
-            <span>Rewrote the Melon handler, the part that loads mods and plugins.</span>
-            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/186">MelonLoader#186</a></span>
+            <span class="refs"><a class="ref mono" href="https://github.com/LavaGang/MelonLoader/pull/832" target="_blank" rel="noopener">MelonLoader#832</a></span>
           </li>
         </ul>
       </div>
@@ -724,8 +717,8 @@ video, img { display: block; width: 100%; max-width: 100%; height: auto; border-
         </dl>
         <div class="links">
           <a href="https://github.com/LavaGang/MelonLoader">Repository</a>
-          <a href="https://github.com/LavaGang/MelonLoader/pulls?q=is%3Apr+author%3Aslxdy">My PRs to MelonLoader</a>
-          <a href="https://github.com/LavaGang/MelonLoader.Installer/pulls?q=is%3Apr+author%3Aslxdy">My PRs to the installer</a>
+          <a href="https://github.com/LavaGang/MelonLoader/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to MelonLoader</a>
+          <a href="https://github.com/LavaGang/MelonLoader.Installer/pulls?q=is%3Apr+author%3Aslxdy" target="_blank" rel="noopener">My PRs to the installer</a>
         </div>
       </aside>
     </div>
